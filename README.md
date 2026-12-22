@@ -14,16 +14,6 @@
   </td>
 </table>
 
-
-<table>
-  <tr>
-    <h3>★ Top Projects</h3>
-    <ul>
-      <p><b>Brin Bakes</b>  A personal recipe book. Front-end developed using PUG, and a back-end supported by SQL.</p>
-    </ul>
-  </tr>
-</table>
-
 <table>
   <tr>
     <h3>☺ Connect</h3>
